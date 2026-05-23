@@ -1,0 +1,19 @@
+{
+  "name": "beday2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotevn": "^0.0.1-security",
+    "express": "^5.2.1",
+    "mongodb": "^7.2.0"
+  }
+}
